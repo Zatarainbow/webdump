@@ -1,0 +1,14 @@
+```
+# Compiled Python files
+*.pyc
+
+# Test artifacts
+test_*.bin
+test_*.marshal
+
+# Results directory (contains generated files)
+results/
+
+# Test directories with compiled files
+test_direct_dump/*.pyc
+```
